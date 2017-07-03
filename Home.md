@@ -1,6 +1,6 @@
 # LSST Camera Visualization User's Guide
 
-Jump to [Table of Contents](#Table-Of-Contents). Help for developers is [here](https://github.com/lsst-camera-visualization/frontend/wiki/Development).
+Jump to [Table of Contents](#table-of-contents). Help for developers is [here](https://github.com/lsst-camera-visualization/frontend/wiki/Development).
 
 # Introduction 
 
