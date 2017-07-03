@@ -5,23 +5,21 @@
 
 Assigns a value to a keyword.  This may be used to control program operation. <br>
 
-### Implemented keywords:
-&nbsp;&nbsp; `imageRepo`: The directory that contains images displayed by the [update_viewer commands](#update_viewer-commands).
+#### Implemented keywords:
+&nbsp;&nbsp;&nbsp;&nbsp; `imageRepo`: The directory that contains images displayed by the [update_viewer commands](#update_viewer-commands).
 
-### Syntax:
-&nbsp;&nbsp;`set_setting keyword value`
+#### Syntax:
+&nbsp;&nbsp;&nbsp;&nbsp;`set_setting keyword value`
 
-### Parameters:
-#### _keyword_
+#### Parameters:
+##### _keyword_
 
-&nbsp;&nbsp; **Type:** String  
-&nbsp;&nbsp; **Description:** The name of the parameter to set.  
+&nbsp;&nbsp;&nbsp;&nbsp; **Type:** String  
+&nbsp;&nbsp;&nbsp;&nbsp; **Description:** The name of the parameter to set.  
 
-#### _value_  
-&nbsp;&nbsp; **Type:** String  
-&nbsp;&nbsp; **Description:** The value to associate with the keyword.  If this parameter is omitted, the value is not changed.  
+##### _value_  
+&nbsp;&nbsp;&nbsp;&nbsp; **Type:** String  
+&nbsp;&nbsp;&nbsp;&nbsp; **Description:** The value to associate with the keyword.  If this parameter is omitted, the value is not changed.  
 
-### Example Usage:
-```
-    set_setting imageRepo /mnt/ramdisk/
-```
+#### Example Usage:
+&nbsp;&nbsp;&nbsp;&nbsp;`set_setting imageRepo /mnt/ramdisk/`
