@@ -1,5 +1,12 @@
-# Information Boxes
+# Table of Contents
 Boxes display the results from most commands.  Some commands (*e.g.*, [`hot_pixel`](#hot_pixel)) display their results directly in the image viewer.
+
++ clear_box
++ create_box
++ default_box
++ delete_box
++ hide_box
++ show_box
 
 # clear_box
 Clears all information from a box.  
