@@ -1,0 +1,26 @@
+# Program Parameters
+
+## set_setting
+
+Assigns a value to a keyword.  This may be used to control program operation. <br>
+
+### Implemented keywords:
+&nbsp;&nbsp; `imageRepo`: The directory that contains images displayed by the [update_viewer commands](#update_viewer-commands).
+
+### Syntax:
+&nbsp;&nbsp;`set_setting keyword value`
+
+### Parameters:
+#### _keyword_
+
+&nbsp;&nbsp; **Type:** String  
+&nbsp;&nbsp; **Description:** The name of the parameter to set.  
+
+#### _value_  
+&nbsp;&nbsp; **Type:** String  
+&nbsp;&nbsp; **Description:** The value to associate with the keyword.  If this parameter is omitted, the value is not changed.  
+
+### Example Usage:
+```
+    set_setting imageRepo /mnt/ramdisk/
+```
