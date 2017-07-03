@@ -1,7 +1,7 @@
 ## Table of Contents
 + [set_setting](#set_setting)
 
-# set_setting
+# `set_setting`
 
 Assigns a value to a keyword.  This may be used to control program operation. <br>
 
