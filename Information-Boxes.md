@@ -81,7 +81,7 @@ This command can also be executed by clicking on the `minimize` icon above the b
 &nbsp;&nbsp;**Description:** The name of the box to hide.
 
 ### Example Usage:
-&nbsp;&nbsp;`hide_box box2`
+    hide_box box2
 
 
 # show_box
@@ -98,4 +98,4 @@ This command can also be executed by clicking on the `maximize` icon above the b
 &nbsp;&nbsp;**Description:** The name of the box to unhide.
 
 ### Example Usage:
-&nbsp;&nbsp;`show_box box2`
+    show_box box2
