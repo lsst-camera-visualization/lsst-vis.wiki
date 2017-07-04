@@ -1,6 +1,6 @@
-## Table of Contents
 Boxes display the results from most commands.  Some commands (*e.g.*, [`hot_pixel`](#hot_pixel)) display their results directly in the image viewer.
 
+## List of Commands
 + [clear_box](#clear_box)
 + [create_box](#create_box)
 + [default_box](#default_box)
