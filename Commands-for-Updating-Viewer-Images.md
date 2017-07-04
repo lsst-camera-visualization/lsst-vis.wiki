@@ -1,4 +1,4 @@
-The visualization can periodically query the image server for new images at an interval the user's control.  When it is running, the displayed image will change every time a new image arrives, provided the interval has elapsed.  When it is paused, the image display is not updated, but the `Update Viewer` status (see [Viewers and image display](#viewers-and-image-display)) shows the availability of a new image.
+The visualization can periodically query the image server for new images at an interval the user's control.  When it is running, the displayed image will change every time a new image arrives, provided the interval has elapsed.  When it is paused, the image display is not updated, but the `Update Viewer` status (see [[Viewers and image display]]) shows the availability of a new image.
 
 ## List of Commands
 The following commands control the automatic retrieval of images.
