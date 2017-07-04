@@ -74,7 +74,7 @@ The command that will be passed to the back end is identical to one entered on t
   + [default_viewer](#default_viewer)
   + [delete_viewer](#delete_viewer)
   + [load_image](#load_image)
-+ [update_viewer commands](#update_viewer-commands)
++ [Commands for Updating Viewer Images](#update_viewer-commands)
   + [uv_freq](#uv_freq)
   + [uv_load_new](#uv_load_new)
   + [uv_pause](#uv_pause)
