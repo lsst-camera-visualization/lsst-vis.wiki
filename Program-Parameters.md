@@ -1,5 +1,5 @@
 ## List of Commands
-+ [set_setting](#set_setting)
++ [`set_setting`](#set_setting)
 
 # `set_setting`
 
