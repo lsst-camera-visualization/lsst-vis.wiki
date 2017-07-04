@@ -28,7 +28,7 @@ Rectangles can be specified with the top, left, bottom, and right coordinates, i
 &nbsp;&nbsp;&nbsp;&nbsp;`average_pixel box1 viewer1 (rect 1000 100 50 1000)`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;The parentheses are required, because this is a single, multicomponent command parameter.
 
-# Drawing with Firefly
+## Drawing with Firefly
 Instead of manually typing in the coordinates, a region can be drawn through the Firefly viewer.  
 
 Steps:
@@ -40,7 +40,7 @@ You may now use that region by clicking on `Choose Command ...` in the Firefly e
 
 **Note:**  Because Firefly does not expose the parameters of a drawn region to the user, we cannot use functionality that refers to "selected" regions to operate on "drawn" regions.
 
-# Selection by Hardware Region Name
+## Selection by Hardware Region Name
 
 Instead of manually typing in coordinates, the user can specify a hardware region by either of two methods:
 * As the cursor moves within a displayed image, the name of the hardware region is displayed in the viewer window below the image display.<br>
