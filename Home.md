@@ -126,40 +126,6 @@ The command that will be passed to the back end is identical to one entered on t
 
 ***************************************
 
-# boundary commands  
-
-## show_boundary
-
-Show the hardware region boundaries on the image display.  
-
-##### Syntax:
-&nbsp;&nbsp;`show_boundary viewer_id`
-
-##### Parameters:
-_viewer\_id_  
-&nbsp;&nbsp;**Type:** String  
-&nbsp;&nbsp;**Description:** Which viewer to analyze.    
-
-##### Example Usage:
-
-&nbsp;&nbsp;`show_boundary viewer2`
-
-===========
-
-## hide_boundary
-
-Hide the hardware region boundaries on the image display.  
-
-##### Syntax:
-`hide_boundary viewer_id`
-
-##### Parameters:
-_viewer\_id_  
-&nbsp;&nbsp;**Type:** String  
-&nbsp;&nbsp;**Description:** Which viewer to analyze.  
-
-##### Example Usage:
-&nbsp;&nbsp;`hide_boundary viewer2`
 
 ***************************************
 
