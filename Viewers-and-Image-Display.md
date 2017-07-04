@@ -1,5 +1,3 @@
-## Viewrs
-
 Every viewer window has two areas.  The upper 85\%, or so, is used to display the image, while the lowest 15\% displays some viewer status and parameters:<br>
 &nbsp;&nbsp;![Viewer_status_area](https://github.com/lsst-camera-visualization/lsst-vis/blob/master/frontend/src/images/Viewer_status_area.jpeg)
 
