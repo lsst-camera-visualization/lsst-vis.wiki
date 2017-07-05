@@ -1,10 +1,13 @@
 # Quick Start
-[Installing Firefly]()  
-[Deploying Tomcat server with the code]()  
+[Installing Firefly]()
+
+[Deploying the lsst-vis code]()
+
 [Using Docker Image]()
 
 # Overview
-[[Introduction|Home#introduction]]  
+[[Introduction|Home#introduction]]
+
 [[User Input|Home#user-input]]
 
 # Command and Usage
