@@ -6,10 +6,10 @@
 [Using Docker Image]()
 
 ## Overview
-#### [Introduction](#introduction)
-#### [User Input](#user-input)
-  + [terminal window](#terminal-window)
-  + [Firefly toolbar](#firefly-toolbar)
+#### [Introduction](home#introduction)
+#### [User Input](home#user-input)
+  + [terminal window](home#terminal-window)
+  + [Firefly toolbar](home#firefly-toolbar)
 #### [[Region Selection]]
   + [[Circles|Region Selection#circles]]
   + [[Rectangles|Region Selection#rectangles]]
