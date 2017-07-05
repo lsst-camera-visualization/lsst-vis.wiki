@@ -20,7 +20,7 @@ Pixel values outside the `min/max` range are displayed in underflow and overflow
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** Which viewer to analyze.    
 
 ##### _region_  
-&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](Home#region-selection)  
+&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](region-selection#)  
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** The image region of interest.  
 
 ##### _nbins_  
@@ -77,7 +77,7 @@ Make a histogram of the average pixel value for each set of `nrowsperbin` rows i
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** Which viewer to analyze.    
 
 ##### _region_  
-&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](Home#region-selection)  
+&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](region-selection#)  
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** The image region of interest.  
 
 ##### _nrowsperbin_ 
