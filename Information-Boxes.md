@@ -1,4 +1,4 @@
-Boxes display the results from most commands.  Some commands (*e.g.*, [`hot_pixel`](#hot_pixel)) display their results directly in the image viewer.
+Boxes display the results from most commands.  Some commands (*e.g.*, [`hot_pixel`](Analysis-Functions#hot_pixel)) display their results directly in the image viewer.
 
 ## List of Commands
 + [`clear_box`](#clear_box)
@@ -85,7 +85,7 @@ This command can also be executed by clicking on the `minimize` icon above the b
 
 
 # `show_box`
-Maximizes a hidden box (*i.e.*, one that was minimized from [hide_box](Home#hide_box)), or pulls a box to the front of the window (if it's behind other elements).  
+Maximizes a hidden box (*i.e.*, one that was minimized from [hide_box](#hide_box)), or pulls a box to the front of the window (if it's behind other elements).  
 If the box is not hidden, the command will do nothing.    
 This command can also be executed by clicking on the `maximize` icon above the box's top-right corner.
 
