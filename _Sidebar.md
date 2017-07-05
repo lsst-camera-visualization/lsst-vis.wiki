@@ -1,16 +1,24 @@
-# Quick Start
+## Quick Start
 [Installing Firefly]()
 
 [Deploying the lsst-vis code]()
 
 [Using Docker Image]()
 
-# Overview
-[[Introduction|Home#introduction]]
+## Overview
+#### [[Introduction|Home#introduction]]
+#### [[User Input|Home#user-input]]
+  + [terminal window](#terminal_window)
+  + [Firefly toolbar](#firefly_toolbar)
+#### [[Region Selection]]
+  + [[Circles|Region Selection#circles]]
+  + [[Rectangles|Region Selection#rectangles]]
+    + [[Selection by Coordinates|Region Selection#selection-by-coordinates]]
+    + [[Drawing with Firefly|Region Selection#drawing-with-firefly]]
+    + [[Selection by Hardware Region Name|Region Selection#selection-by-hardware-region-name]]
 
-[[User Input|Home#user-input]]
 
-# Command Usage
+## Command Usage
 #### [[Program Parameters]]
   + [[set_setting|Program Parameters#set_setting]]
 
@@ -40,13 +48,6 @@
   + [[hide_boundary|Boundary Commands#hide_boundary]]
   + [[show_boundary|Boundary Commands#show_boundary]]
 
-#### [[Region Selection]]
-  + [[Circles|Region Selection#circles]]
-  + [[Rectangles|Region Selection#rectangles]]
-    + [[Selection by Coordinates|Region Selection#selection-by-coordinates]]
-    + [[Drawing with Firefly|Region Selection#drawing-with-firefly]]
-    + [[Selection by Hardware Region Name|Region Selection#selection-by-hardware-region-name]]
-
 #### [[Analysis Functions]]
   + [[average_pixel|Analysis Functions#average_pixel]]
   + [[hot_pixel|Analysis Functions#hot_pixel]]
@@ -57,4 +58,5 @@
   + [[graph_noise|Data Display Commands#graph_noise]]
   + [[graph_proj|Data Display Commands#graph_proj]]
 
-# Other
+## Other
+[Issues](https://github.com/lsst-camera-visualization/lsst-vis/issues)
