@@ -1,6 +1,6 @@
 # LSST Camera Visualization User's Guide
 
-Jump to [Table of Contents](#table-of-contents). Help for developers is [here](https://github.com/lsst-camera-visualization/frontend/wiki/Development).
+[Table of Contents](https://github.com/lsst-camera-visualization/lsst-vis/wiki) is available in the sidebar. Help for developers is [here](https://github.com/lsst-camera-visualization/frontend/wiki/Development).
 
 # Introduction 
 
@@ -22,7 +22,7 @@ All terminal commands use the following syntax:
 
 * Parameters are separated by one or more spaces. 
 * Parameters may not contain spaces, except as described below.  Parameters may contain numbers or letters, and are not case sensitive (*e.g.*, "Box" is equivalent to "box").
-* If a parameter requires more than one piece of data, wrap the parameter in parentheses, and separate each datum by a space (See [rectangle region selection](Home#rectangles) for example usage).
+* If a parameter requires more than one piece of data, wrap the parameter in parentheses, and separate each datum by a space (See [rectangle region selection](Region-Selection#rectangles) for example usage).
 * While typing commands, a context-sensitive template will appear at the top of the terminal, in order to help the user with proper command syntax.
 * Previous commands can be recalled via the up-arrow and edited, if desired.
 
@@ -47,54 +47,10 @@ The Firefly toolbar is activated by clicking on the toolbar selection icon in th
 &nbsp;&nbsp;![FT-activation](https://github.com/lsst-camera-visualization/lsst-vis/blob/master/frontend/src/images/FF_toolbar_activation.jpeg)
 ![FT](https://github.com/lsst-camera-visualization/lsst-vis/blob/master/frontend/src/images/FF_toolbar.jpeg)<br>
 
-The tool of interest here is the region drawing tool (See [Rectangles](Home#rectangles)).  If one draws a region, the Firefly extended toolbar is activated.  
+The tool of interest here is the region drawing tool (See [Rectangles](Region-Selection#rectangles)).  If one draws a region, the Firefly extended toolbar is activated.  
 &nbsp;&nbsp;![FT-secondary](https://github.com/lsst-camera-visualization/lsst-vis/blob/master/frontend/src/images/FF_secondary_toolbar.jpeg)<br>
 
 The extended toolbar contains some Firefly tools (*e.g.*, zoom to selection) and a `Choose command` button. Clicking this button pops up a list of the visualization commands that can operate on the drawn region, with  parameter entry boxes:<br>
 &nbsp;&nbsp;![param-entry](https://github.com/lsst-camera-visualization/lsst-vis/blob/master/frontend/src/images/Parameter_entry_window.jpeg)
 
-The command that will be passed to the back end is identical to one entered on the command line.  
-
-# Table Of Contents
-+ [Introduction](#introduction)
-+ [User Input](#user-input)
-  + [terminal window](#terminal_window)
-  + [Firefly toolbar](#firefly_toolbar)
-+ [[Program Parameters]]  
-  + [[set_setting|Program Parameters#set_setting]]
-+ [[Information Boxes]]  
-  + [[clear_box|Information Boxes#clear_box]]
-  + [[create_box|Information Boxes#create_box]]
-  + [[default_box|Information Boxes#default_box]]
-  + [[delete_box|Information Boxes#delete_box]]
-  + [[hide_box|Information Boxes#hide_box]]
-  + [[show_box|Information Boxes#show_box]]
-+ [[Viewers and Image Display]] 
-  + [[create_viewer|Viewers and Image Display#create_viewer]]
-  + [[default_viewer|Viewers and Image Display#default_viewer]]
-  + [[delete_viewer|Viewers and Image Display#delete_viewer]]
-  + [[load_image|Viewers and Image Display#load_image]]
-+ [[Commands for Updating Viewer Images]]
-  + [[uv_freq|Commands for Updating Viewer Images#uv_freq]]
-  + [[uv_load_new|Commands for Updating Viewer Images#uv_load_new]]
-  + [[uv_pause|Commands for Updating Viewer Images#uv_pause]]
-  + [[uv_resume|Commands for Updating Viewer Images#uv_resume]]
-  + [[uv_start|Commands for Updating Viewer Images#uv_start]]
-  + [[uv_update|Commands for Updating Viewer Images#uv_update]]
-+ [[Boundary Commands]]  
-  + [[hide_boundary|Boundary Commands#hide_boundary]]
-  + [[show_boundary|Boundary Commands#show_boundary]]
-+ [[Region Selection]]
-  + [[Circles|Region Selection#circles]]
-  + [[Rectangles|Region Selection#rectangles]]
-    + [[Selection by Coordinates|Region Selection#selection-by-coordinates]]
-    + [[Drawing with Firefly|Region Selection#drawing-with-firefly]]
-    + [[Selection by Hardware Region Name|Region Selection#selection-by-hardware-region-name]]
-+ [[Analysis Functions]] 
-  + [[average_pixel|Analysis Functions#average_pixel]]
-  + [[hot_pixel|Analysis Functions#hot_pixel]]
-  + [[noise|Analysis Functions#noise]]
-+ [[Data Display Commands]]
-    + [[graph_pixe|Data Display Commands#graph_pixel]]
-    + [[graph_noise|Data Display Commands#graph_noise]]
-    + [[graph_proj|Data Display Commands#graph_proj]]
+The command that will be passed to the back end is identical to one entered on the command line.
