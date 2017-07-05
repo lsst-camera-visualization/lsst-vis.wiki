@@ -22,7 +22,7 @@
     + [[Selection by Hardware Region Name|Region Selection#selection-by-hardware-region-name]]
 
 
-## Command Usage
+## Command Line Usage
 ### [[Program Parameters]]
   [`set_setting`](Program-Parameters#set_setting)
 
