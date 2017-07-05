@@ -90,11 +90,11 @@ The command that will be passed to the back end is identical to one entered on t
     + [Selection by Coordinates](#selection-by-coordinates)
     + [Drawing with Firefly](#drawing-with-firefly)
     + [Selection by Hardware Region Name](#selection-by-hardware-region-name)
-+ [Analysis Functions](#analysis-functions)  
-  + [average_pixel](#average_pixel)  
-  + [hot_pixel](#hot_pixel)  
-  + [noise](#noise)
++ [[Analysis Functions]] 
+  + [[average_pixel|Analysis Functions#average_pixel]]
+  + [[hot_pixel|Analysis Functions#hot_pixel]]
+  + [[noise|Analysis Functions#noise]]
 + [[Data Display Commands]]
-    + [[graph_pixel|Data Display Commands#graph_pixel]]
+    + [[graph_pixe|Data Display Commands#graph_pixel]]
     + [[graph_noise|Data Display Commands#graph_noise]]
     + [[graph_proj|Data Display Commands#graph_proj]]
