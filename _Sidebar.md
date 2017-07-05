@@ -8,8 +8,8 @@
 ## Overview
 #### [Introduction](#introduction)
 #### [User Input](#user-input)
-  + [terminal window](terminal_window)
-  + [Firefly toolbar](firefly_toolbar)
+  + [terminal window](#terminal-window)
+  + [Firefly toolbar](#firefly-toolbar)
 #### [[Region Selection]]
   + [[Circles|Region Selection#circles]]
   + [[Rectangles|Region Selection#rectangles]]
