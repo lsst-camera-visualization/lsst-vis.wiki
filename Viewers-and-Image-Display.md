@@ -11,9 +11,9 @@ The left half displays (from top to bottom):
 * Instructions for selecting hardware regions.<br>
   `Shift-clic`k selects the current hardware region.<br>
   `shift-double-click` selects an entire amplifier (all four of its hardware regions) as a single region.
-* A clickable button (`Execute command over selected region`) that pops up a list of visualization commands similar to the one produced by the `Choose command ...` button (see [Firefly toolbar](#firefly_toolbar)), except that it operates on "selected", not "drawn", regions.  See [Drawing with Firefly](#drawing-with-firefly) for the reason for this separation of functionality.
+* A clickable button (`Execute command over selected region`) that pops up a list of visualization commands similar to the one produced by the `Choose command ...` button (see [Firefly Toolbar](Home#firefly-toolbar)), except that it operates on "selected", not "drawn", regions.  See [Drawing with Firefly](Region-Selection#drawing-with-firefly) for the reason for this separation of functionality.
 
-The right half displays the settings and status of the [update_viewer commands](#update_viewer-commands).
+The right half displays the settings and status of the [update_viewer commands](Commands-for-Updating-Viewer-Images#update_viewer-commands).
 * If image updating is active, there is a `Pause` button.  If updating is paused, it becomes `Resume`'<br>
   **To be added:** The image update interval (in milliseconds).
 * If there are no images newer than the one being displayed, show `There are no new images.`<br>
