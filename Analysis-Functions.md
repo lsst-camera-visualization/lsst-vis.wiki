@@ -20,7 +20,7 @@ Calculates the average pixel value for the region.
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** Which viewer to analyze.     
 
 ##### _region_  
-&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](Home#region-selection)  
+&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](region-selection#)  
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** The region of interest.  
 
 #### Example Usage:
@@ -44,7 +44,7 @@ Marks the pixels above the specified threshold within the specified region.
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** The threshold for the pixel to be considered 'hot'.
 
 ##### _region_  
-&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](Home#region-selection)  
+&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](region-selection#)  
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** The region to analyze.  
 
 #### Example Usage:
@@ -71,7 +71,7 @@ Display the pixel noise (square root of the second moment) for the region.
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** Which viewer to analyze.      
 
 ##### _region_  
-&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](Home#region-selection)  
+&nbsp;&nbsp;&nbsp;&nbsp;**Type:** [Region](region-selection#)  
 &nbsp;&nbsp;&nbsp;&nbsp;**Description:** The region of interest.  
 
 #### Example Usage:
