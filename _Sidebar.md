@@ -6,11 +6,15 @@
 [Using Docker Image]()
 
 ## Overview
-#### [Introduction](https://github.com/lsst-camera-visualization/lsst-vis/wiki#introduction)
-#### [Terminal Window](https://github.com/lsst-camera-visualization/lsst-vis/wiki#terminal-window)
+[Introduction](https://github.com/lsst-camera-visualization/lsst-vis/wiki#introduction)
+
+[Terminal Window](https://github.com/lsst-camera-visualization/lsst-vis/wiki#terminal-window)
+
   + [User Input](https://github.com/lsst-camera-visualization/lsst-vis/wiki#user-input)
-#### [Firefly Toolbar](home#firefly-toolbar)
-#### [[Region Selection]]
+
+[Firefly Toolbar](https://github.com/lsst-camera-visualization/lsst-vis/wiki#firefly-toolbar)
+
+[[Region Selection]]
   + [[Circles|Region Selection#circles]]
   + [[Rectangles|Region Selection#rectangles]]
     + [[Selection by Coordinates|Region Selection#selection-by-coordinates]]
