@@ -1,4 +1,4 @@
-*Commands which their parameters include regions can also use [[region selection]].*
+*Command which its parameter includes a region in a viewer (selected or predefined hardware region) can also use [[region selection]].*
 ## List of Commands
 + [`average_pixel`](#average_pixel)
 + [`hot_pixel`](#hot_pixel)
