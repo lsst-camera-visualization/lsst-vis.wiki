@@ -60,7 +60,7 @@ The command that will be passed to the back end is identical to one entered on t
 + [User Input](#user-input)
   + [terminal window](#terminal_window)
   + [Firefly toolbar](#firefly_toolbar)
-+ [Program Parameters](#program-parameters)  
++ [[Program Parameters]](#program-parameters)  
   + [set_setting](#set_setting)
 + [Information Boxes](#information-boxes)  
   + [clear_box](#clear_box)
@@ -94,44 +94,7 @@ The command that will be passed to the back end is identical to one entered on t
   + [average_pixel](#average_pixel)  
   + [hot_pixel](#hot_pixel)  
   + [noise](#noise)
-+ [data_display commands](#data_display-commands) 
-    + [graph_pixel](#graph_pixel) 
-    + [graph_noise](#graph_noise) 
-    + [graph_proj](#graph_proj) 
-
-**************************************
-
-
-***************************************
-
-
-===========
-
-
-===========
-
-
-
-***************************************
-***************************************
-
-
-***************************************
-
-
-
-***************************************
-
-
-
-***************************************
-
-
-***************************************
-
-
-***************************************
-
-
-***************************************
-
++ [[Data Display Commands]]
+    + [[graph_pixel|Data Display Commands#graph_pixel]]
+    + [[graph_noise|Data Display Commands#graph_noise]]
+    + [[graph_proj|Data Display Commands#graph_proj]]
