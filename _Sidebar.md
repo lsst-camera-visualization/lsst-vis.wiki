@@ -5,23 +5,6 @@
 
 [Using Docker Image]()
 
-## Overview
-[Introduction](https://github.com/lsst-camera-visualization/lsst-vis/wiki#introduction)
-
-[Terminal Window](https://github.com/lsst-camera-visualization/lsst-vis/wiki#terminal-window)
-
-  + [User Input](https://github.com/lsst-camera-visualization/lsst-vis/wiki#user-input)
-
-[Firefly Toolbar](https://github.com/lsst-camera-visualization/lsst-vis/wiki#firefly-toolbar)
-
-[[Region Selection]]
-  + [[Circles|Region Selection#circles]]
-  + [[Rectangles|Region Selection#rectangles]]
-    + [[Selection by Coordinates|Region Selection#selection-by-coordinates]]
-    + [[Drawing with Firefly|Region Selection#drawing-with-firefly]]
-    + [[Selection by Hardware Region Name|Region Selection#selection-by-hardware-region-name]]
-
-
 ## Command Line Usage
 ### [[Program Parameters]]
   [`set_setting`](Program-Parameters#set_setting)
@@ -61,6 +44,22 @@
   [`graph_pixel`](Data-Display-Commands#graph_pixel)
   [`graph_noise`](Data-Display-Commands#graph_noise)
   [`graph_proj`](Data-Display-Commands#graph_proj)
+
+## Overview
+[Introduction](https://github.com/lsst-camera-visualization/lsst-vis/wiki#introduction)
+
+[Terminal Window](https://github.com/lsst-camera-visualization/lsst-vis/wiki#terminal-window)
+
+  + [User Input](https://github.com/lsst-camera-visualization/lsst-vis/wiki#user-input)
+
+[Firefly Toolbar](https://github.com/lsst-camera-visualization/lsst-vis/wiki#firefly-toolbar)
+
+[[Region Selection]]
+  + [[Circles|Region Selection#circles]]
+  + [[Rectangles|Region Selection#rectangles]]
+    + [[Selection by Coordinates|Region Selection#selection-by-coordinates]]
+    + [[Drawing with Firefly|Region Selection#drawing-with-firefly]]
+    + [[Selection by Hardware Region Name|Region Selection#selection-by-hardware-region-name]]
 
 ## Other
 [Issues](https://github.com/lsst-camera-visualization/lsst-vis/issues)
