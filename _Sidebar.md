@@ -58,7 +58,7 @@
   [`noise`](Analysis-Functions#noise)
 
 ### [[Data Display Commands]]
-  [`graph_pixe`](Data-Display-Commands#graph_pixel)
+  [`graph_pixel`](Data-Display-Commands#graph_pixel)
   [`graph_noise`](Data-Display-Commands#graph_noise)
   [`graph_proj`](Data-Display-Commands#graph_proj)
 
