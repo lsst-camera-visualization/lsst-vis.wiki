@@ -1,6 +1,6 @@
 # LSST Camera Visualization User's Guide
 
-[Table of Contents](https://github.com/lsst-camera-visualization/lsst-vis/wiki) is available in the sidebar. Help for developers is [here](https://github.com/lsst-camera-visualization/lsst-vis/wiki/Development).
+**[Commands and Table of Contents](https://github.com/lsst-camera-visualization/lsst-vis/wiki) are available in the sidebar.** Help for developers is [here](https://github.com/lsst-camera-visualization/lsst-vis/wiki/Development).
 
 # Introduction 
 
